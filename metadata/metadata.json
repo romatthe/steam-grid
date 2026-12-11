@@ -2875,9 +2875,14 @@
     "sort_as": "Myst 1"
   },
   {
+    "appid": 244430,
+    "name": "RealMyst: Masterpiece Edition",
+    "sort_as": "Myst 1 RE 1"
+  },
+  {
     "appid": 1255560,
     "name": "Myst (2021)",
-    "sort_as": "Myst 1 RE"
+    "sort_as": "Myst 1 RE 2"
   },
   {
     "appid": 63610,
